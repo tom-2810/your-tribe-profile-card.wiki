@@ -20,8 +20,9 @@ Na wat twijfelen kwam ik tot de conclusie dat ik helemaal niet tevreden was met 
 Inspiratie uit een Formula 1 spel:
 ![Schermafbeelding 2022-09-09 112116](https://user-images.githubusercontent.com/112861614/189317258-dad7f608-cd1d-4086-b207-b9979389ad95.png)
 
-Ik had het idee dat dit ontwerp mij verder bracht en had het een beetje uitgewerkt in HTML en CSS. De informatie die ik wilde tonen kwam alleen nog niet zo goed tot zijn recht. Dus liet ik mij inspireren door een ontwerp die ik op Dribbble tegenkwam. Een dashboard-achtige pagina. Eerst toon ik weer de schets op papier, maar daarna ook al in de browser (nog niet helemaal af).
+Ik had het idee dat dit ontwerp mij verder bracht en had het een beetje uitgewerkt in HTML en CSS. De informatie die ik wilde tonen kwam alleen nog niet zo goed tot zijn recht. Dus liet ik mij inspireren door een ontwerp die ik op Dribbble tegenkwam. Een dashboard-achtige pagina. Eerst toon ik weer de schets op papier, Figma ontwerp, maar daarna ook al in de browser (nog niet helemaal af).
 ![20220909_110818](https://user-images.githubusercontent.com/112861614/189318049-db40e4c5-c4d2-450d-8215-9bb51d4358fd.jpg)
+![Schermafbeelding 2022-09-09 112811](https://user-images.githubusercontent.com/112861614/189318750-f34f1a78-2d8c-44bc-99bb-e7f53d1e82f6.png)
 
 ![Schermafbeelding 2022-09-09 112536](https://user-images.githubusercontent.com/112861614/189318143-3cad2f55-23ad-4d88-a0a0-3f2e041f8059.png)
 
