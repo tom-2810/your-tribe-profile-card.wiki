@@ -20,4 +20,10 @@ Na wat twijfelen kwam ik tot de conclusie dat ik helemaal niet tevreden was met 
 Inspiratie uit een Formula 1 spel:
 ![Schermafbeelding 2022-09-09 112116](https://user-images.githubusercontent.com/112861614/189317258-dad7f608-cd1d-4086-b207-b9979389ad95.png)
 
-Ik had het idee dat dit ontwerp mij verder bracht en had het een beetje uitgewerkt in HTML en CSS. 
+Ik had het idee dat dit ontwerp mij verder bracht en had het een beetje uitgewerkt in HTML en CSS. De informatie die ik wilde tonen kwam alleen nog niet zo goed tot zijn recht. Dus liet ik mij inspireren door een ontwerp die ik op Dribbble tegenkwam. Een dashboard-achtige pagina. Eerst toon ik weer de schets op papier, maar daarna ook al in de browser (nog niet helemaal af).
+![20220909_110818](https://user-images.githubusercontent.com/112861614/189318049-db40e4c5-c4d2-450d-8215-9bb51d4358fd.jpg)
+
+![Schermafbeelding 2022-09-09 112536](https://user-images.githubusercontent.com/112861614/189318143-3cad2f55-23ad-4d88-a0a0-3f2e041f8059.png)
+
+
+Het is misschien opgevallen dat ik de verhouding voor een mobiel apparaat aan hou. Hiervoor heb ik bewust gekozen, zodat ik het later gemakkelijk naar een desktop variant kan omzetten. Dit maakt het design responsive.
