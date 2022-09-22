@@ -1,4 +1,6 @@
-Welcome to the your-tribe-profile-card wiki!
+Inhoudsopgave
+
+[Analyseren](https://github.com/tom-2810/your-tribe-profile-card/wiki/Analyseren)
 
 -Opdrachtomschrijving
 
