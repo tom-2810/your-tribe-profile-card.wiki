@@ -11,7 +11,7 @@ Ook voegde ik een icoontje toe, die aangeeft dat het kaartje kan draaien.
 Dit werkte ik verder uit door wat html elementen aan te duiden. En wat duidelijker te schetsen.
 ![20220909_110606](https://user-images.githubusercontent.com/112861614/189316377-e4875c2d-2ced-4d05-a002-7428348cb1b1.jpg)
 
-## 🎨 Digitaal ontwerp
+## 💡 Nieuw idee
 Na wat twijfelen kwam ik tot de conclusie dat ik helemaal niet tevreden was met deze ontwerpen. De UI vond ik niet mooi en ik zag de UX er ook niet echt op vooruit gaan. Dus heb ik het even helemaal anders aangepakt. De volgende schets en digitaal ontwerp was het resultaat. Ook heb ik mijn inspiratie hieronder toegevoegd voor dit ontwerp.
 ![20220909_110649](https://user-images.githubusercontent.com/112861614/189316661-f3555b62-9bcf-4974-9d60-55dc85093bee.jpg)
 ![20220909_110705](https://user-images.githubusercontent.com/112861614/189317469-33a8b7c8-caf5-4c47-a637-85a1ccbf309d.jpg)
@@ -23,6 +23,7 @@ Na wat twijfelen kwam ik tot de conclusie dat ik helemaal niet tevreden was met 
 Inspiratie uit een Formula 1 spel:
 ![Schermafbeelding 2022-09-09 112116](https://user-images.githubusercontent.com/112861614/189317258-dad7f608-cd1d-4086-b207-b9979389ad95.png)
 
+## 🎨 Digitaal ontwerp
 Ik had het idee dat dit ontwerp mij verder bracht en had het een beetje uitgewerkt in HTML en CSS. De informatie die ik wilde tonen kwam alleen nog niet zo goed tot zijn recht. Dus liet ik mij inspireren door een ontwerp die ik op Dribbble tegenkwam. Een dashboard-achtige pagina. Eerst toon ik weer de schets op papier, Figma ontwerp, maar daarna ook al in de browser (nog niet helemaal af).
 ![20220909_110818](https://user-images.githubusercontent.com/112861614/189318049-db40e4c5-c4d2-450d-8215-9bb51d4358fd.jpg)
 ![Schermafbeelding 2022-09-09 112811](https://user-images.githubusercontent.com/112861614/189318750-f34f1a78-2d8c-44bc-99bb-e7f53d1e82f6.png)
