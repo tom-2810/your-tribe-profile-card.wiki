@@ -1,4 +1,4 @@
-# Opdrachtomschrijving
+##Opdrachtomschrijving
 
 Na het volgen van deze leertaak heb ik zelf een visitekaartje ontworpen en gemaakt. Dit doe ik de Development Lifecycle. Hiervoor heb ik een aantal eigen ontwerpbeslissingen gemaakt en HTML (voor de structuur), CSS (voor de vormgeving) en JS (voor de interactie) gebruikt om het ontwerp te bouwen. Tot slot heb ik mijn visitekaartje gepubliceerd via GitHub pages.
 
