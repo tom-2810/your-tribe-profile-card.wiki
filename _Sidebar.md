@@ -4,3 +4,4 @@
 * [Bouwen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Bouwen)
 * [Integreren](https://github.com/tom-2810/your-tribe-profile-card/wiki/Integreren)
 * [Testen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Testen)
+* [CSS Selectoren en Properties](https://github.com/tom-2810/your-tribe-profile-card/wiki/CSS-Selectoren-en-Properties)
