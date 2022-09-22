@@ -1,3 +1,4 @@
+* [Home](https://github.com/tom-2810/your-tribe-profile-card/wiki/Home)
 * [Analyseren](https://github.com/tom-2810/your-tribe-profile-card/wiki/Analyseren)
 * [Ontwerpen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Ontwerpen)
 * [Bouwen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Bouwen)
