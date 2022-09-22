@@ -1,0 +1,5 @@
+* [Analyseren](https://github.com/tom-2810/your-tribe-profile-card/wiki/Analyseren)
+* [Ontwerpen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Ontwerpen)
+* [Bouwen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Bouwen)
+* [Integreren](https://github.com/tom-2810/your-tribe-profile-card/wiki/Integreren)
+* [Testen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Testen)
