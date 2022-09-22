@@ -7,5 +7,7 @@ Ik heb keuzes gemaakt tussen kennis gerelateerde onderwerpen en hobby's.
 - favoriete nummers en films/series
 - extra stukje tekst waar ik wat over mezelf vertel
 
+Ik ben van plan om te beginnen met een mobiel design. Dit is namelijk compacter dan voor op desktop en tablet. Hierdoor kan ik mijn visitekaartje later beter integreren voor andere apparaten.
+
 Nu ik dit goed op een rijtje heb ben ik inspiratie gaan opdoen.
 Hiervoor heb ik websites zoals Pinterest en Dribbble voor gebruikt.
