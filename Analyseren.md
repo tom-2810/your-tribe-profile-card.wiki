@@ -1,6 +1,8 @@
 ## 📅 Plan de campagne
 Eerst heb ik goed nagedacht over welke informatie ik op mijn visitekaartje wil tonen.
 Ik heb keuzes gemaakt tussen kennis gerelateerde onderwerpen en hobby's.
+
+### 😃 Vereiste info
 - profiel foto
 - link naar mijn GitHub
 - hobby's
