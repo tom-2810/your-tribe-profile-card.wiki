@@ -1,7 +1,4 @@
-## Inhoudsopgave
-
-### [Analyseren](https://github.com/tom-2810/your-tribe-profile-card/wiki/Analyseren)
-### [Bouwen](https://github.com/tom-2810/your-tribe-profile-card/wiki/Bouwen)
+[Inhoudsopgave](https://github.com/tom-2810/your-tribe-profile-card/wiki/_Sidebar)
 
 -Opdrachtomschrijving
 
