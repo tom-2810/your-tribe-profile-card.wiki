@@ -8,4 +8,4 @@ Tijdens het testen kwam ik erachter dat niet alles zichtbaar was. Mijn profiel f
 
 ## 🔴 Live
 
-Nu is het belangrijk dat mijn lokale werk ook live goed werkt. Dit heb ik gedaan door mijn project te pushen naar mijn GitHub. Hierna kon ik mijn visitekaartje op alle apparaten openen. Dus ook op mijn telefoon wat mijn hoofddoel was.
+Nu is het belangrijk dat mijn lokale werk ook live goed werkt. Dit heb ik gedaan door mijn project te pushen naar mijn GitHub. Hierna kon ik mijn visitekaartje op alle apparaten openen. Dus ook op mijn telefoon wat mijn hoofddoel was. Deze live test is geslaagd en daarmee is mijn visitekaartje voor nu 😆 af.
