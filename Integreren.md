@@ -1,2 +1,2 @@
 Tijdens de integratie fase van de dev-life cycle, heb ik mijn visitekaartje gepubliceerd.
-Hiervoor heb ik een custom domain aangemaakt via GitHub. [Tom's Visitekaartje](http://tom.student.fdnd.nl/).
+Hiervoor heb ik een custom domain aangemaakt op GitHub. Mijn visitekaartje is voor iedereen toegankelijk via deze link: [Tom's Visitekaartje](http://tom.student.fdnd.nl/).
